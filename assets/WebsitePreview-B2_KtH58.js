@@ -42,6 +42,7 @@ import{r as s,p,j as e,d as i,m as c}from"./index-BwLbvoua.js";const l=c`
   animation-delay: ${t=>t.index*.1}s;
   animation-fill-mode: both;
   
+  
   &:before {
     content: '';
     position: absolute;
