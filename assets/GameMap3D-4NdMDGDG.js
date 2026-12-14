@@ -1,4 +1,4 @@
-import{r as Tr,j as xu}from"./index-vQF0eniy.js";import{T as br,O as St}from"./GameApp-BOg6jtKs.js";/**
+import{r as Tr,j as xu}from"./index-CNEEITEY.js";import{T as br,O as St}from"./GameApp-Lzsvz0uR.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT
