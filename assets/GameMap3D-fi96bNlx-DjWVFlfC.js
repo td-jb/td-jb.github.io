@@ -1,4 +1,4 @@
-import{E as Ma,R as Sh}from"./index-CKZJNyg_.js";import{T as Ta,O as yt}from"./GameApp-Lzsvz0uR-Cfw5Y6bR.js";/**
+import{E as Ma,R as Sh}from"./index-Bk7ufm5e.js";import{T as Ta,O as yt}from"./GameApp-3_7mkLTK-c1bFkbbK.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT
